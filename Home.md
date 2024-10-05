@@ -1,1 +1,1 @@
-Welcome to the __zombie_nomnom__ wiki!
+Welcome to the __Zombie Nom Nom__ wiki!
