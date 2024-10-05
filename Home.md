@@ -1,1 +1,1 @@
-Welcome to the zombie_nomnom wiki!
+Welcome to the ~~zombie_nomnom~~ wiki!
